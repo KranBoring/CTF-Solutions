@@ -27,7 +27,7 @@
           return H(seed) ^ K
       return H(LE_int(plaintext[i - 1])) ^ K
   ```
-* Ở block index 1, giá trị $prev_1 = H(seed) \oplus K$, còn khi sang block index 2, giá trị $prev_2 = H(\text{LE\_int}(plaintext[1])) \oplus K = H(\text{LE\_int}(GENESIS!)) \oplus K$
+* Ở block index 1, giá trị $prev_1 = H(seed) \oplus K$, còn khi sang block index 2, giá trị $prev_2 = H(\text{LE\\_int}(plaintext[1])) \oplus K = H(\text{LE\_int}(GENESIS!)) \oplus K$
 * Ta biết trước khối `GENESIS!`và ta hoàn toàn có thể tự tính $H(\text{LE\_int}(GENESIS!))$, khi ta lấy $prev_2 \oplus H(\text{LE\_int}(GENESIS!))$, sẽ thu được giá trị $K$ (")>.
 
 #### 4. Ý tưởng khai thác
