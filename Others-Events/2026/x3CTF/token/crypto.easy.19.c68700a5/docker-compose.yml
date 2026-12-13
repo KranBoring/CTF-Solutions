@@ -1,0 +1,10 @@
+version: "3"
+services:
+  token:
+    image: token:latest
+    build:
+      context: .
+    environment:
+      - FLAG=x3c{placeholder}
+    ports:
+      - "8000:8000"

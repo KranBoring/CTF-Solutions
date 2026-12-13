@@ -27,4 +27,4 @@ roots = [int(r) for r in P.roots(multiplicities=False)]
 print(roots)
 # Vì vai trò a, b, c đối xứng nên duyệt 6 hoán vị để lấy đúng thứ tự ban đầu
 for a, b, c in permutations(roots):
-	print(f"W1{{{123 * a + 456 * b + 789 * c}}}")
+    print(f"W1{{{123 * a + 456 * b + 789 * c}}}")

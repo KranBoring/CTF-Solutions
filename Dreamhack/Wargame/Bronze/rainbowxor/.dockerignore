@@ -1,0 +1,7 @@
+# Keep build context clean
+**/__pycache__/
+*.pyc
+.env
+*.env
+secret/
+venv/

@@ -31,4 +31,5 @@
 
 * Script: [Đọc](solve.py)
 * ```
+  academy{0f6319e761f35be768ac4651ab6a42ef}
   ```

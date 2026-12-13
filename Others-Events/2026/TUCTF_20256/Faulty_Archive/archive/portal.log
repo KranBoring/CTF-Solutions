@@ -1,0 +1,13 @@
+
+[INFO] Backup service initialized
+[INFO] Rotation policy loaded
+[INFO] key-archive-01 purge complete
+[INFO] key-archive-02 purge complete
+
+[INFO] Audit exception granted for key-archive-03
+
+[DEBUG] archival blob id=7b91
+[DEBUG] payload=bj01OTAwMjI5MTQ1NTg0MzM2NDE3MzgxOTIxMTEyMzg3NTkxMzI3Mjk5NDE1NTI0NDE2NTE1NjIxNzk2MjA5Njc2MDY2MjMxOTY0MjQyNDczNDI5MzQwMTkzOTM5NjU1MjE0MTMyMjMxNTU2MTEyODc4MTk5MzY5NDE4NzgyMTk2NDk3NjgwMjY1NTE1NjQ4NDAxMDI5MjUxOTc2OTgyODg3ODA4NjcxMTkxNzI0MzA1NTM1ODgyODg1OTk4OTkzODMzMzA5MjEyOTMyNDcyNjMwNTg4NDkxMzE4ODU0Nzk0ODU5OTk3NzQ5MTU0MDg3Nzg0NjgzOTE3MTc0MDA4NzQ3NzcxMDcxMTkwMzIxMjQxMDIxODQ1ODkxMTAwOTk1MjQxODQ1NTcwMDIwNTcwNzg5NTQ5MQplPTY1NTM3Cg==
+
+[INFO] archival verification complete
+[INFO] system shutdown

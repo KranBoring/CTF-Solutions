@@ -7,3 +7,4 @@
 - [WannaGame Recruit 2026](./WannaGame_Recruit_2026/README.md) (3/4)
 - [FortID CTF 2026](./FortID_CTF_2026/README.md) (3/6)
 - [W1n.game Training 2026](./W1n.game_Training/README.md) (2/2)
+- [WannaGame Freshman 2026](./WannaGame_Freshman_2026/README.md) (8/8)

@@ -22,7 +22,7 @@ def scalar_multiplication(P, n):
     Q = Point(1, 0)
     while n > 0:
         if n % 2 == 1:
-            Q = point_addition(Q, P)
+            Q = point_addition(Q, P) 
         P = point_addition(P, P)
         n = n//2
     return Q

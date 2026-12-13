@@ -27,8 +27,7 @@
 * Với mỗi str trong list, sẽ có 2 trạng thái đối với ciphertext là đã xor và chưa xor với str. Ta rút gọn list `random_strs` xuống còn 5 phần tử (`ever`bị lặp và mỗi str chỉ có 2 trạng thái)
 * Khi đó, sẽ có $2^5 = 32$ ciphertext khác nhau, trong đó sẽ có 1 ciphertext chính là kết quả của encrypt flag với key ở đầu source code: $C = flag \oplus key$
 * Ta biết 1 phần bản rõ là `academy{` hoặc là `picoCTF{`. Ta chỉ cần xor ciphertext với 1 phần bản rõ để khôi phục lại 1 phần khóa.
-* Nếu key dài hơn đoạn bản rõ đã biết quá nhiều (trên 4 byte)  **trong khi ciphertext quá ngắn để phân tích thống kê** , ta gần như không thể brute-force phần khóa còn lại
-* Tuy nhiên, nếu key dài hơn bản rõ đã biết và dài hơn cỡ 4 ký tự thôi thì ta gần như không thể brute force phần còn lại của key và không thể giải được bài này.
+* Nếu key dài hơn đoạn bản rõ đã biết quá nhiều (trên 4 byte)  **trong khi ciphertext quá ngắn để phân tích thống kê** , ta gần như không thể brute-force phần khóa còn lại và ta không thể giải bài này.
 
 #### 4. Exploit chain
 

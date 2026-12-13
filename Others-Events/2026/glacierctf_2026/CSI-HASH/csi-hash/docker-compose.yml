@@ -1,0 +1,14 @@
+services:
+  csi-hash:
+    image: localhost/csi-hash
+    container_name: csi-hash
+    build: .
+    ports:
+      - 127.0.0.1:1337:1337
+    environment:
+      - HOST=127.0.0.1
+      - PORT=1337
+      - TIMEOUT=180
+    user: 1000:1000
+    tmpfs: /tmp
+    platform: linux/amd64

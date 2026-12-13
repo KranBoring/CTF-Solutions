@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "algorithm": "AES-256-GCM",
+        "nonce": "Lo6dus5Wp3j/vnNV",
+        "ciphertext": "hRFWoPsFFgZTmgDYCJqONXogJ250ku5GV0s2E73umxJJD+Ph",
+        "aad_hint": "Ss21KiaD0R3M3M9U2YO9/Q=="
+    },
+    {
+        "id": 3,
+        "algorithm": "AES-256-GCM",
+        "nonce": "8HaY8SIpNCtqoJdb",
+        "ciphertext": "eeMdHTbALzdU1ewVCXl65woSp0jxn0TMp8G1KqFvBvIdIzFPJkfaSLdr/i2j",
+        "aad_hint": "m6Gly1lZWMcB9ckyWFgDgw=="
+    },
+    {
+        "id": 4,
+        "algorithm": "AES-256-GCM",
+        "nonce": "ZRHZ+VTh5ZLbPTzL",
+        "ciphertext": "1NjJcvaQb/SWhvbUYIsTVnJOTY9/emAay6EcpDv2oSImv+NpCGA=",
+        "aad_hint": "/NrM5NFCOURRCLccDm8F/Q=="
+    },
+    {
+        "id": 2,
+        "algorithm": "AES-256-GCM",
+        "nonce": "kKlmE6roEA/Turas",
+        "ciphertext": "pzjW3S2XjloHdjb2Ady+PdZr/u9sEQar4149z6uUKkO5OYW9Dk1gftHoVeI=",
+        "aad_hint": "9I9+5NEdlOvyJBoit38s7g=="
+    },
+    {
+        "id": 5,
+        "algorithm": "AES-256-GCM",
+        "nonce": "+m5Tg+DWObrUl9UN",
+        "ciphertext": "/0zqGVzzam+FD9RGB0PQKA//aBRDmhFhgb4iRey9m2yQkXBSlSMsLxosYoEF",
+        "aad_hint": "ERNHj7jXOHWNNG2jVQD0qg=="
+    }
+]

@@ -7,14 +7,14 @@ from binascii import unhexlify
 io = remote("xebec.cylabacademy.net", 33337)
 
 class Oracle(BaseSocketOracle):
-	def get_ciphertext(self):
-		self.io.recvline()
-		return bytes.fromhex(self.io.recvline().strip().decode())
+    def get_ciphertext(self):
+        self.io.recvline()
+        return bytes.fromhex(self.io.recvline().strip().decode())
 
-	def encrypt(self, plaintext):
-		self.io.recvuntil(b"? ")
-		self.io.sendline(plaintext.hex().encode())
-		return bytes.fromhex(self.io.recvline().strip().decode())
+    def encrypt(self, plaintext):
+        self.io.recvuntil(b"? ")
+        self.io.sendline(plaintext.hex().encode())
+        return bytes.fromhex(self.io.recvline().strip().decode())
 
 def main():
     oracle = Oracle(io)

@@ -6,7 +6,7 @@ def main() -> None:
     data = open("enc_flag").read()
     ciphertext = b64decode((b64decode(data).decode()).split('\'')[1]).decode()
     for key in range(26):
-        flag = caesar_cipher(ciphertext, key, 'decode')
+        flag = caesar_cipher(ciphertext, key, 'd')
         if flag.startswith('academy'):
             print(flag)
             break

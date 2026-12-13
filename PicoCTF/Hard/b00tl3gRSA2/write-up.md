@@ -13,7 +13,7 @@
 #### 2. Exploit chain
 
 * Mình có hướng dẫn chi tiết về wiener's attack ở bài `Small Trouble`: [Đọc](../../Medium/Small_Trouble/write-up.md)
-* Script: [Đọc](solve.py)
+* Script: [Đọc](solve.sage)
 * ```
   academy{bad_1d3a5_8722867}
   ```

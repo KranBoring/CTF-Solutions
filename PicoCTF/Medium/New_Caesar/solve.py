@@ -4,9 +4,9 @@ LOWERCASE_OFFSET = ord("a")
 ALPHABETb16 = string.ascii_lowercase[:16]
 
 def shift(c, k):
-	t1 = ord(c) - LOWERCASE_OFFSET
-	t2 = ord(k) - LOWERCASE_OFFSET
-	return ALPHABETb16[(t1 - t2) % len(ALPHABETb16)]
+    t1 = ord(c) - LOWERCASE_OFFSET
+    t2 = ord(k) - LOWERCASE_OFFSET
+    return ALPHABETb16[(t1 - t2) % len(ALPHABETb16)]
 
 def b16_decode(cipher):
     dec = ""

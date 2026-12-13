@@ -2,7 +2,7 @@
 
 | Challenge | Write-up |
 | --- | --- |
-| [Token Appreciation](https://cryptohack.org/challenges/web/#header-token-appreciation) | Chưa có write-up |
+| [Token Appreciation](https://cryptohack.org/challenges/web/#header-token-appreciation) | [Đọc write-up](Token_Appreciation/write-up.md) |
 | [JWT Sessions](https://cryptohack.org/challenges/web/#header-jwt-sessions) | Chưa có write-up |
 | [No Way JOSE](https://cryptohack.org/challenges/web/#header-no-way-jose) | Chưa có write-up |
 | [JWT Secrets](https://cryptohack.org/challenges/web/#header-jwt-secrets) | Chưa có write-up |

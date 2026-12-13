@@ -7,8 +7,7 @@ from CTF_Crypto_Attack.Util.factordb import get_factors
 from Crypto.Util.number import long_to_bytes
 
 #q, p = https://factordb.com
-res = get_factors(N)
-q, p = [int(i['base']) for i in res['result']['factors']]
+q, p = get_factors(N, prime_only_mode=True)
 
 T = (q - 1)*(p - 1)
 ds = [pow(e[1], -1, T) for e in  f_keys][::-1]

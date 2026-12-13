@@ -4,7 +4,7 @@ from CTF_Crypto_Attack.Symmetric import vigenere_cipher
 def main() -> None:
     key = "SOLVECRYPTO"
     ciphertext = "UFJKXQZQUNB"
-    flag = vigenere_cipher(ciphertext, key, 'decode')
+    flag = vigenere_cipher(ciphertext, key, 'd')
     print(flag)
 
 if __name__ == "__main__":

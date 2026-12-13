@@ -1,0 +1,20 @@
+<!doctype html>
+
+<head>
+    <title>Fun notes app</title>
+</head>
+
+<body>
+    {% for message in get_flashed_messages() %}
+    <div class="flash">{{ message }}</div>
+    <br />
+    {% endfor %}
+
+    <a href="/register">Register</a>
+    <br />
+    <a href="/login">Login</a>
+    <br />
+    <a href="/profiles">View profiles</a>
+    <br />
+    <a href="/profile">View your own profile</a>
+</body>

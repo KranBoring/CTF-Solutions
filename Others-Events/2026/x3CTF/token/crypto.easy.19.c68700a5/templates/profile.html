@@ -1,0 +1,29 @@
+<!doctype html>
+
+<head>
+    <title>Profile</title>
+</head>
+
+<body>
+    {% for message in get_flashed_messages() %}
+    <div class="flash">{{ message }}</div>
+    <br />
+    {% endfor %}
+
+    <h1>{{ username }}</h1>
+
+    <br />
+
+    {% if note is defined %}
+    <form action="/profile" method="post">
+        <textarea name="profile" id="profile">{{ profile }}</textarea>
+        <br />
+        <textarea name="note" id="note">{{ note }}</textarea>
+        <br />
+        <input type="submit" value="Update profile" />
+    </form>
+    {% else %}
+    <p>{{ profile }}</p>
+    {% endif %}
+
+</body>

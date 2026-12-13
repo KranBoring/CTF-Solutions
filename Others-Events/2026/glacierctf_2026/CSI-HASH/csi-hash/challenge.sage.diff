@@ -1,0 +1,12 @@
+diff --git a/crypto/CSI-Hash/challenge/challenge.sage b/crypto/CSI-Hash/challenge/challenge.sage
+index 7d90a64..063e25f 100644
+--- a/crypto/CSI-Hash/challenge/challenge.sage
++++ b/crypto/CSI-Hash/challenge/challenge.sage
+@@ -32,6 +32,7 @@ class CSI_HASH:
+         i = 1
+         while i < len(blocks):
+             block_result = self.process_block(block_result, blocks[i])
++            i += 1
+ 
+         return block_result
+ 

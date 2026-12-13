@@ -1,9 +1,15 @@
-#!/usr/bin/env python3
+from itertools import permutations
+from sage.all import PolynomialRing, ZZ
 
+s1 = 779122598205443694565344617967399722167
+s2 = 196487786916397904192643381759626074607590751745631772329891131596526673844879
+s3 = 15864378984956659850534060107405422568891641699308509134070157505662198692417476378386001170963905568690006431674713
 
-def main() -> None:
-    pass
+R = PolynomialRing(ZZ, "x")
+x = R.gen()
 
+P = x**3 - s1 * x**2 + s2 * x - s3
+roots = [int(r) for r in P.roots(multiplicities=False)]
 
-if __name__ == "__main__":
-    main()
+for a, b, c in permutations(roots):
+    print(f"W1{{{123 * a + 456 * b + 789 * c}}}")

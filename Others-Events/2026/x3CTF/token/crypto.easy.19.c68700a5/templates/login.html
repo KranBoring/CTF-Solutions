@@ -1,0 +1,25 @@
+<!doctype html>
+
+<head>
+    <title>Login</title>
+</head>
+
+<body>
+    {% for message in get_flashed_messages() %}
+    <div class="flash">{{ message }}</div>
+    <br />
+    {% endfor %}
+
+    <a href="/register">Register</a>
+    <br />
+
+    <form action="/login" method="post">
+        <label for="user">Username: </label>
+        <input type="text" name="user" id="user" required />
+        <br />
+        <label for="passwd">Password: </label>
+        <input type="text" name="passwd" id="passwd" required />
+        <br />
+        <input type="submit" value="Log in" />
+    </form>
+</body>

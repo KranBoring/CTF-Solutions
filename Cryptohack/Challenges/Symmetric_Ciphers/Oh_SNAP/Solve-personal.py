@@ -11,7 +11,7 @@ def main():
         oracle=oracle,
         known_prefix=b"crypto{",
         max_workers=256
-	)
+    )
     print(flag)
 
 if __name__ == '__main__':

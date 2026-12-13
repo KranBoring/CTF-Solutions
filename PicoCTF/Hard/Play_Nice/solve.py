@@ -5,23 +5,23 @@ io = remote("xebec.cylabacademy.net", 36338)
 SQUARE_SIZE = 6
 
 def generate_square(alphabet):
-	assert len(alphabet) == pow(SQUARE_SIZE, 2)
-	matrix = []
-	for i, letter in enumerate(alphabet):
-		if i % SQUARE_SIZE == 0:
-			row = []
-		row.append(letter)
-		if i % SQUARE_SIZE == (SQUARE_SIZE - 1):
-			matrix.append(row)
-	return matrix
+    assert len(alphabet) == pow(SQUARE_SIZE, 2)
+    matrix = []
+    for i, letter in enumerate(alphabet):
+        if i % SQUARE_SIZE == 0:
+            row = []
+        row.append(letter)
+        if i % SQUARE_SIZE == (SQUARE_SIZE - 1):
+            matrix.append(row)
+    return matrix
 
 def get_index(letter, matrix):
-	for row in range(SQUARE_SIZE):
-		for col in range(SQUARE_SIZE):
-			if matrix[row][col] == letter:
-				return (row, col)
-	print("letter not found in matrix.")
-	exit()
+    for row in range(SQUARE_SIZE):
+        for col in range(SQUARE_SIZE):
+            if matrix[row][col] == letter:
+                return (row, col)
+    print("letter not found in matrix.")
+    exit()
 
 def decrypt_pair(pair, matrix):
     p1 = get_index(pair[0], matrix)
@@ -35,18 +35,18 @@ def decrypt_pair(pair, matrix):
         return matrix[p1[0]][p2[1]] + matrix[p2[0]][p1[1]]
 
 def decrypt_string(ciphertext, matrix):
-	result = ""
-	for i in range(0, len(ciphertext), 2):
-		result += decrypt_pair(ciphertext[i:i+2], matrix)
-	return result
+    result = ""
+    for i in range(0, len(ciphertext), 2):
+        result += decrypt_pair(ciphertext[i:i+2], matrix)
+    return result
 
 def payload(payload):
-	io.sendline(str(payload).encode())
-	print(payload)
+    io.sendline(str(payload).encode())
+    print(payload)
 
 def reuntil(text):
-	res = io.recvuntil(text.encode())
-	print(res.decode())
+    res = io.recvuntil(text.encode())
+    print(res.decode())
 
 reuntil("Here is the alphabet: ")
 alphabet = io.recvline().strip().decode()

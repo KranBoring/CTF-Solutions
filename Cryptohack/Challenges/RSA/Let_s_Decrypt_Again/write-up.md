@@ -25,7 +25,7 @@
 #### 4. Ý tưởng khai thác
 
 * Ở bài này, ta không thể làm theo cách cũ là gửi $e = 1, N = \sigma - digest$, bởi vì $N$ đã bị cố định ở bước `set_pubkey`
-* Bằng cách tạo ra $N$ rất trơn. Bởi vì $N$ trơn nên ta dễ dàng giải được phương trình đồng dư: $\sigma^{e_i} \equiv msg_i \pmod N$ và tìm ra được $e_i$ của cả 3 lần xác thực 
+* Bằng cách tạo ra $N$ rất trơn. Bởi vì $N$ trơn nên ta dễ dàng giải được phương trình đồng dư: $\sigma^{e_i} \equiv msg_i \pmod N$ và tìm ra được $e_i$ của cả 3 lần xác thực
 
 #### 5. Exploit chain
 

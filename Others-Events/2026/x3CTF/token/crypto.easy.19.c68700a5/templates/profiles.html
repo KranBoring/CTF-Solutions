@@ -1,0 +1,20 @@
+<!doctype html>
+
+<head>
+    <title>Profiles</title>
+</head>
+
+<body>
+    {% for message in get_flashed_messages() %}
+    <div class="flash">{{ message }}</div>
+    <br />
+    {% endfor %}
+
+    <a href="/profile">My profile</a>
+    <br />
+    <br />
+    {% for uid, name in profiles %}
+    <a href="/profile?profile={{ uid }}">{{ name }}</a>
+    <br />
+    {% endfor %}
+</body>

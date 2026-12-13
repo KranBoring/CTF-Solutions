@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>CTF Login</title>
+<h2>Login (CTF challenge)</h2>
+<p>저장된 비밀번호의 해시 H(pw):</p>
+<pre style="background:#eee;padding:8px">{{ hash_value }}</pre>
+
+<form method="post" style="margin-top:12px">
+  <label>password:
+    <input name="pw" autocomplete="off" />
+  </label>
+  <button type="submit">Login</button>
+</form>
+
+{% if error %}
+<p style="color:#c00;margin-top:8px">{{ error }}</p>
+{% endif %}

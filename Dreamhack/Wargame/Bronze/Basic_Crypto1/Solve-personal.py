@@ -1,9 +1,7 @@
-#!/usr/bin/env python3
+from CTF_Crypto_Attack.Symmetric import caesar_cipher
+from pathlib import Path
+import re
 
-
-def main() -> None:
-    pass
-
-
-if __name__ == "__main__":
-    main()
+data = Path('encode.txt').read_text()
+for i in range(26):
+    print(f"DH{{{re.sub(r' ' , '_', caesar_cipher(data, i))}}}")

@@ -1,0 +1,25 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>CTF Dashboard - XOR oracle</title>
+<h2>Dashboard — XOR Oracle</h2>
+
+<p>이 페이지에서는 텍스트(PT)를 입력하면 서버가 내부에 보관한 FLAG와 XOR 연산을 수행하여 <strong>CT</strong>를 Base64로 반환합니다.</p>
+<p>서버는 FLAG 값을 절대 노출하지 않습니다.</p>
+
+<form method="post" style="margin-top:12px">
+  <label>Plaintext (PT):
+    <input name="pt" style="width:60%" value="{{ pt_input|default('') }}" />
+  </label>
+  <button type="submit">Submit</button>
+</form>
+
+{% if error %}
+<p style="color:#c00;margin-top:8px">{{ error }}</p>
+{% endif %}
+
+{% if output_b64 %}
+<h3>Result</h3>
+<p>CT (base64):</p>
+<pre style="background:#000;color:#0f0;padding:8px">{{ output_b64 }}</pre>
+<p>Notes: CT is produced as CT = PT_bytes XOR FLAG_bytes (FLAG is repeated cyclically if PT is longer).</p>
+{% endif %}
