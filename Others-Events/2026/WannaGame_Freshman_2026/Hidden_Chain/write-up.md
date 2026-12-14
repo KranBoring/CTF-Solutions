@@ -43,7 +43,7 @@
           previous_value = chain_value
       return plaintext
   ```
-* Ở biến `chain_value`, server đã decrypt bằng $k_2$ trước khi bước vào CBC decrypt, payload của ta bao gồm $V_{-1} = IV$ và $C_0 = E_{k_2}(V_0)$, $C_0$ đi qua $D_{k_2}$ rồi thành $V_0$ =)))), lúc này, oracle của server chả khác gì CBC truyền thống :V
+* Ở biến `chain_value`, server đã decrypt bằng $k_2$ trước khi bước vào CBC decrypt, payload của ta bao gồm  $IV_{fake}$ và $C_0 = E_{k_2}(V_0)$, $C_0$ đi qua $D_{k_2}$ rồi thành $V_0$ =)))), lúc này, oracle của server chả khác gì CBC truyền thống :V, khi tìm được $D_{k_1}(V_0) = P_0 \oplus V_{-1}$, ta chỉ cần xor với $V_{-1} = IV$ và ta khôi phục được inner_key.
 * Khi khôi phục được inner_key, ta còn các khối $C_1, C_2,...$, nhưng không biết các khối trạng thái ở giữa trước đó $V_0, V_1,...$, ta lấy inner_key decrypt các khối $C_0 ,C_1,...$ thu được $V_0,V_1,...$, từ đoạn này trở đi, ta chỉ cần nối tiếp sử dụng CBC Padding Oracle Attack và giải mã được toàn bộ $secret$ của server.
 * Tuy nhiên, phần lớn thời gian thực hiện CBC Padding Oracle Attack không phải đến từ thuật toán phức tạp, mà đến từ độ trễ khứ hồi mạng (RTT) khi giao tiếp tuần tự kiểu Stop-and-Wait. Việc gửi tuần tự lặp lại quá trình : **Gửi payload lên server -> Chờ gửi -> Server nhận, xử lý và trả về -> Chờ gửi ->Client**, mỗi bytes $secret$ muốn khôi phục được phải gửi $256$ payload khác nhau (nếu như biết trước cấu trúc của $secret$ thì ta có thể giảm số lượng payload), và ta phải lặp lại quá trình đó $4096$ lần cho mỗi khối cần giải mã =))))
 * Lúc này, ta có kỹ thuật là TCP pipelining để giải quyết vấn đề này.
