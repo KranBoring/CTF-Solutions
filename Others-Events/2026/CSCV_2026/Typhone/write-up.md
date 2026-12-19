@@ -125,8 +125,8 @@ $$
 
 $$
 \begin{aligned}
-  d_2 \equiv a \cdot d_1 \pmod p \to a &\equiv d_2 \cdot d_1^{-1}  \pmod p \\
-  c &\equiv x_1 - x_0 \cdot a  \pmod p
+  d_2 \equiv a \cdot d_1 \pmod p \to &a \equiv d_2 \cdot d_1^{-1}  \pmod p \\
+  &c \equiv x_1 - x_0 \cdot a  \pmod p
 \end{aligned}
 $$
 
@@ -384,11 +384,13 @@ ccC,ccT = etaC.encrypt_and_digest(cc_plain)
   * Điều kiện đi kèm: **$0 \le k_i < B = 2^{128}$**
 
 $$
-s_i \equiv k_i^{-1}(z_i + d_e \cdot r_i) \pmod n \\\\
-\text{Nhân 2 vế với }k_i \cdot s_i^{-1} \pmod n \text{ để cô lập ẩn nhỏ }k_i \\\\ 
-k_i \equiv \underbrace{(r_i s_i^{-1} \bmod n)}_{t_i} \cdot d_e + \underbrace{(z_i s_i^{-1} \bmod n)}_{u_i} \pmod n \\\\ 
-\text{Chuyển về đẳng thức trên tập số nguyên }\mathbb{Z} \text{ bằng các thương số } q_i \in \mathbb{Z}: \\\\ 
-q_i \cdot n + d_e \cdot t_i + 1 \cdot u_i = k_i \qquad (i = 0, 1, \dots, m - 1)
+\begin{gathered}
+  s_i \equiv k_i^{-1}(z_i + d_e \cdot r_i) \pmod n \
+  \text{Nhân 2 vế với }k_i \cdot s_i^{-1} \pmod n \text{ để cô lập ẩn nhỏ }k_i \\
+  k_i \equiv \underbrace{(r_i s_i^{-1} \bmod n)}_{t_i} \cdot d_e + \underbrace{(z_i s_i^{-1} \bmod n)}_{u_i} \pmod n \\
+  \text{Chuyển về đẳng thức trên tập số nguyên }\mathbb{Z} \text{ bằng các thương số } q_i \in \mathbb{Z}: \\
+  q_i \cdot n + d_e \cdot t_i + 1 \cdot u_i = k_i \qquad (i = 0, 1, \dots, m - 1)
+\end{gathered}
 $$
 
 * Dựng ma trận cơ sở $(m + 2) \cdot (m + 2)$ theo Kannan's Embedding, đặt trọng số cân bằng cột **$W_d = \frac{B}{n}$**
