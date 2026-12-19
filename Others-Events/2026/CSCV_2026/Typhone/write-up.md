@@ -385,7 +385,7 @@ ccC,ccT = etaC.encrypt_and_digest(cc_plain)
 
 $$
 \begin{gathered}
-  s_i \equiv k_i^{-1}(z_i + d_e \cdot r_i) \pmod n \
+  s_i \equiv k_i^{-1}(z_i + d_e \cdot r_i) \pmod n \\
   \text{Nhân 2 vế với }k_i \cdot s_i^{-1} \pmod n \text{ để cô lập ẩn nhỏ }k_i \\
   k_i \equiv \underbrace{(r_i s_i^{-1} \bmod n)}_{t_i} \cdot d_e + \underbrace{(z_i s_i^{-1} \bmod n)}_{u_i} \pmod n \\
   \text{Chuyển về đẳng thức trên tập số nguyên }\mathbb{Z} \text{ bằng các thương số } q_i \in \mathbb{Z}: \\
