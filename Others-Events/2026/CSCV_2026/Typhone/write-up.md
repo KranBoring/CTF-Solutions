@@ -103,37 +103,45 @@
 * Ta dựa vào list **out**, gồm 5 số giả ngẫu nhiên liên tiếp từ **LCG** của challenges.
 
 $$
-x_0 \equiv (a \cdot seed + c) \pmod p \\\\
-x_1 \equiv (a \cdot x_0 + c) \pmod p \\\\
-x_2 \equiv (a \cdot x_1 + c) \pmod p \\\\
-x_3 \equiv (a \cdot x_2 + c) \pmod p \\\\
-x_4 \equiv (a \cdot x_3 + c) \pmod p
+\begin{aligned} 
+  x_0 &\equiv (a \cdot \text{seed} + c) \pmod p \\ 
+  x_1 &\equiv (a \cdot x_0 + c) \pmod p \\ 
+  x_2 &\equiv (a \cdot x_1 + c) \pmod p \\ 
+  x_3 &\equiv (a \cdot x_2 + c) \pmod p \\ 
+  x_4 &\equiv (a \cdot x_3 + c) \pmod p 
+\end{aligned}
 $$
 
 * Ta đặt:
 
 $$
-d_1 \equiv x_1 - x_0 \pmod p\\\\
-d_2 \equiv x_2 - x_1 \pmod p
+\begin{aligned}
+  d_1 &\equiv x_1 - x_0 \pmod p \\
+  d_2 &\equiv x_2 - x_1 \pmod p
+\end{aligned}
 $$
 
 * Khi đó, **a, c** khôi phục lại được bằng cách:
 
 $$
-d_2 \equiv a \cdot d_1 \pmod p \to a \equiv d_2 \cdot d_1^{-1}  \pmod p \\\\
-c \equiv x_1 - x_0 \cdot a  \pmod p
+\begin{aligned}
+  d_2 \equiv a \cdot d_1 \pmod p \to a &\equiv d_2 \cdot d_1^{-1}  \pmod p \\
+  c &\equiv x_1 - x_0 \cdot a  \pmod p
+\end{aligned}
 $$
 
 * Ta sinh ra **x5**, tìm được **k0**, ta giải mã được AES GCM của `α`
 * Ta thu được **Hn** và **Hc**, với $e = 3$, có 3 bản mã và 3 modulus cùng 1 plaintext là **Mh** (chính là **s1**), ta dùng đòn tấn công Hastad’s Broadcast để khôi phục **s1**
 
 $$
-c_1 \equiv Mh^3 \pmod {n_1} \\\\ 
-c_2 \equiv Mh^3 \pmod {n_2} \\\\ 
-c_3 \equiv Mh^3 \pmod {n_3} \\\\
-\text{Sử dụng định lý số dư trung hoa} \\\\ 
-C \equiv Mh^3 \pmod {n_1n_2n_3} \\\\ 
-\text{Vì } Mh^3 < n_1n_2n_3 \text{, nên } C = Mh^3 \text{, ta khai căn nguyên bậc 3 là thu được }Mh
+\begin{gathered}
+c_1 \equiv M_h^3 \pmod{n_1} \\
+c_2 \equiv M_h^3 \pmod{n_2} \\
+c_3 \equiv M_h^3 \pmod{n_3} \\
+\text{Sử dụng Định lý số dư Trung Hoa:} \\
+C \equiv M_h^3 \pmod{n_1 n_2 n_3} \\
+\text{Vì } M_h^3 < n_1 n_2 n_3 \text{ nên } C = M_h^3\text{, khai căn bậc 3 trên } \mathbb{Z} \text{ thu được } M_h
+\end{gathered}
 $$
 
 * Ta khôi phục được **s1**, ta giải mã AES GCM của `γ`
