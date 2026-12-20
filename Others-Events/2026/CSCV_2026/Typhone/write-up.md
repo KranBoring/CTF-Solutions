@@ -396,7 +396,13 @@ $$
 * Dựng ma trận cơ sở $(m + 2) \cdot (m + 2)$ theo Kannan's Embedding, đặt trọng số cân bằng cột **$W_d = \frac{B}{n}$**
 
 $$
-M = \begin{pmatrix} n & 0 & \cdots & 0 & 0 & 0 \\\\ 0 & n & \cdots & 0 & 0 & 0 \\\\ \vdots & \vdots & \ddots & \vdots & \vdots & \vdots \\\\ 0 & 0 & \cdots & n & 0 & 0 \\\\ t_0 & t_1 & \cdots & t_{m-1} & B/n & 0 \\\\ u_0 & u_1 & \cdots & u_{m-1} & 0 & B \end{pmatrix}
+M = \begin{pmatrix} n & 0 & \cdots & 0 & 0 & 0 \\
+  0 & n & \cdots & 0 & 0 & 0 \\
+  \vdots & \vdots & \ddots & \vdots & \vdots & \vdots \\
+  0 & 0 & \cdots & n & 0 & 0 \\
+  t_0 & t_1 & \cdots & t_{m-1} & B/n & 0 \\
+  u_0 & u_1 & \cdots & u_{m-1} & 0 & B 
+\end{pmatrix}
 $$
 
 * Khi nhân tổ hợp nguyên **$\vec{c} = (q_0, q_1, \dots, q_{m-1}, d_e, 1)$** vào bên trái ma trận **$M$**, ta thu được vector mục tiêu thuộc mạng **$\mathcal{L}(M)$**:
